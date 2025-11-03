@@ -1,0 +1,30 @@
+using System;
+
+class MessagePrinter
+{
+    static void Main()
+    {
+        Console.WriteLine("Please enter the message: C# is fun i am going to code C# tomorrow ");
+        string message = Console.ReadLine();
+
+        Console.WriteLine("\nOriginal Message:");
+        Console.WriteLine(message);
+
+        Console.WriteLine("\nReversed Message:");
+        char[] reversedArray = message.ToCharArray();
+        Array.Reverse(reversedArray);
+        Console.WriteLine(new string(reversedArray));
+
+        Console.WriteLine("\nTop to Bottom:");
+        foreach (char c in message)
+        {
+            Console.WriteLine(c);
+        }
+
+        Console.WriteLine("\nTop to Bottom (Reversed):");
+        for (int i = message.Length - 1; i >= 0; i--)
+        {
+            Console.WriteLine(message[i]);
+        }
+    }
+}
